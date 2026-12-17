@@ -4,6 +4,11 @@ Un rastreador de precios de combustible (gasolina y diésel) de código abierto 
 
 Este proyecto ha sido un intento de probar el nuevo mundo del *vibe coding* con una aplicación que pueda resultar útil.
 
+
+# [AVISO DE NO ACTUALIZACIÓN]
+
+Desde el 12 de Diciembre de 2026 la aplicación dejó de poder actualizarse debido a una caída del Endpoint del MITECO, resultando en un servidor inaccesible. Voy a dejar la página de Github existir, al menos hasta que se compruebe que el servidor se dejará definitivamente como obsoleto. En el caso contrario, si se actualizase el endpoint (y me doy cuenta), actualizaré el código para gestionar el nuevo endpoint y la estructura de los datos si fuese necesario para que se ponga en funcionamiento de nuevo.
+
 ---
 
 ## 🌟 Características Principales
